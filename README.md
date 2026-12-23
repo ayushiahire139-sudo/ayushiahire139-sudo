@@ -1,6 +1,6 @@
 <!-- ==================== AI/ML DEVELOPER BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:1E1B4B,100:7C3AED&height=210&section=header&text=Ayushi%20Ahire&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Aspiring%20AI%2FML%20Engineer&descAlignY=60&descSize=18&descColor=E9D5FF" width="100%" alt="Ayushi Ahire Banner" />
+  <img src="./assets/ayushi-github-banner.png" width="100%" alt="Ayushi Ahire Banner"/>
 </div>
 
 <!-- ==================== ANIMATED TYPING INTRO ==================== -->
